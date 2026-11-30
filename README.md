@@ -68,8 +68,8 @@ Requirements:
 * npm
 
 ```bash
-git clone https://github.com/JinwooK-res/microplastics-exposure-calculator.git
-cd microplastics-exposure-calculator
+git clone https://github.com/JinwooK-res/microplastic-exposure-calculator.git
+cd microplastic-exposure-calculator
 npm ci
 cp .env.example .env
 npm run dev
